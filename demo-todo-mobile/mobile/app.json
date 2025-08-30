@@ -1,0 +1,20 @@
+{
+"expo": {
+"name": "Demo Todo Mobile",
+"slug": "demo-todo-mobile",
+"scheme": "demotodo",
+"version": "1.0.0",
+"orientation": "portrait",
+"assetBundlePatterns": ["**/*"],
+"ios": {
+"supportsTablet": true,
+"infoPlist": {
+"NSAppTransportSecurity": { "NSAllowsArbitraryLoads": true }
+}
+},
+"android": {
+"usesCleartextTraffic": true
+},
+"web": { "bundler": "metro", "output": "static" }
+}
+}
